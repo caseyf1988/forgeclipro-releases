@@ -2,6 +2,45 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2676</title>
+            <pubDate>Sat, 28 Nov 2026 12:22:13 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611281205</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2676</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2676&lt;/h2&gt;
+&lt;p&gt;Build 202611281205 · commit 7872c2b20 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a draft&amp;#x27;s answer is one sentence; the card says how it stands (#775)&lt;/li&gt;
+&lt;li&gt;fix(palette): the narrow palette fills its sheet from the top&lt;/li&gt;
+&lt;li&gt;fix(keys): the narrow layout answers the keyboard (#782)&lt;/li&gt;
+&lt;li&gt;feat(smith): &amp;quot;Ask Smith&amp;quot; from anywhere: a key, the menu bar, a link, the system&amp;#x27;s shortcut, the Home Screen icon (#772 step 8)&lt;/li&gt;
+&lt;li&gt;fix(smith): a schedule&amp;#x27;s next run in the Scheduled list&amp;#x27;s words; a watching schedule is not &amp;quot;finished&amp;quot;&lt;/li&gt;
+&lt;li&gt;fix(drawer): choosing the thread already open closes the drawer&lt;/li&gt;
+&lt;li&gt;feat(smith): a press adds a drafted reminder to the device&amp;#x27;s own Reminders (app half, step 7)&lt;/li&gt;
+&lt;li&gt;feat(smith): draft a reminder from a sentence (server half, step 7)&lt;/li&gt;
+&lt;li&gt;feat(smith): the card for drafted work says its harness and takes a change (step 4d)&lt;/li&gt;
+&lt;li&gt;feat(smith): past the third of a kind, an answer leads to the whole list (GH #772)&lt;/li&gt;
+&lt;li&gt;feat(smith): an agent or a schedule Smith names is one tap away (GH #772, step 5c)&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith › Model says which model answers Smith; open menus kept out of page redraws&lt;/li&gt;
+&lt;li&gt;feat(smith): a thread Smith names is one tap from its answer (#772 step 5b)&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith reads the threads of the server the device has open (GH #772, step 5a)&lt;/li&gt;
+&lt;li&gt;feat(smith): work for a project is drafted as a card and opened as a new thread, words unsent (#772 step 4c)&lt;/li&gt;
+&lt;li&gt;feat(smith): a task for an agent is drafted from a sentence, never handed over (#772 step 4b)&lt;/li&gt;
+&lt;li&gt;fix(smith): one sentence when no server runs Smith (GH #776)&lt;/li&gt;
+&lt;li&gt;feat(smith): Start&amp;#x27;s doors open the drawer on the list they name&lt;/li&gt;
+&lt;li&gt;feat(smith): Start, an iPhone first screen that is Smith&amp;#x27;s page with a second face&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith&amp;#x27;s page asks Smith&amp;#x27;s own conversation and runs its reads&lt;/li&gt;
+&lt;li&gt;feat(smith): Manage in sections, one shown at a time (#772)&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith&amp;#x27;s own conversation, server side (step 2 of one assistant)&lt;/li&gt;
+&lt;li&gt;fix(release): a package retires its spent build inputs once accepted&lt;/li&gt;
+&lt;li&gt;fix(composer): name a switched-off provider in the model menu; one Codex destination is two taps&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2676-202611281205/ForgeCLI-Pro-1.6.0-dev.2676.dmg" length="270316244" type="application/octet-stream" sparkle:edSignature="vjVAH08kTG8LDZsx1hSCPah2t9wx/eWwgmC/acmgsKai3NuUAwNcixrsw0/03YRwZ1+MkYpeH3fkPDMrEfcBAA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2627</title>
             <pubDate>Fri, 27 Nov 2026 10:20:59 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
