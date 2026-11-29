@@ -2,6 +2,22 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2772</title>
+            <pubDate>Sun, 29 Nov 2026 16:59:28 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611291639</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2772</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2772&lt;/h2&gt;
+&lt;p&gt;Build 202611291639 · commit b34b795ee · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(apple): the composer&amp;#x27;s pill is the harness&amp;#x27;s mark and the model&amp;#x27;s name&lt;/li&gt;
+&lt;li&gt;feat(smith): the start stays, with a way to the conversation and back&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2772-202611291639/ForgeCLI-Pro-1.6.0-dev.2772.dmg" length="269692583" type="application/octet-stream" sparkle:edSignature="MppgN0YBj910GBTr0xMK3Vysl6ZSNj+TVTeDdokJ8oci0LBzbhXQe2GXYopgcs8k5eaHouFhW4WTHSUxIXfiCg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2769</title>
             <pubDate>Sun, 29 Nov 2026 13:33:35 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
