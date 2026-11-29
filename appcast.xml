@@ -2,6 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2766</title>
+            <pubDate>Sun, 29 Nov 2026 11:40:56 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611291119</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2766</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2766&lt;/h2&gt;
+&lt;p&gt;Build 202611291119 · commit 2eca11cda · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(pairing): a paired device its administrator names an administrator (GH #791)&lt;/li&gt;
+&lt;li&gt;fix(smith): Manage&amp;#x27;s index never squeezes a section&amp;#x27;s name&lt;/li&gt;
+&lt;li&gt;fix(smith): what is scheduled is the schedules; asked to forget, no note is drafted&lt;/li&gt;
+&lt;li&gt;fix(apple): a thread&amp;#x27;s saved copy keeps its queue; Smith&amp;#x27;s two-part reasons stand apart&lt;/li&gt;
+&lt;li&gt;fix(smith): Manage&amp;#x27;s index keeps one row height on the iPhone&lt;/li&gt;
+&lt;li&gt;fix(mac): a sheet no longer renames the window; Add Project has one Cancel and whole rows&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2766-202611291119/ForgeCLI-Pro-1.6.0-dev.2766.dmg" length="261447354" type="application/octet-stream" sparkle:edSignature="QGOdIa1MsOFf8rofXX8eQtg8zFeTBWiabvbe65YKNWKX5+oHT/mW6qGdJDjXAavWvkbqUlrppEOyq2tQdlphCA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2750</title>
             <pubDate>Sun, 29 Nov 2026 07:10:52 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
