@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2741</title>
+            <pubDate>Sun, 29 Nov 2026 04:55:43 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611290443</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2741</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2741&lt;/h2&gt;
+&lt;p&gt;Build 202611290443 · commit e52e3da08 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): changing a draft with a second sentence makes a card, not words&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2741-202611290443/ForgeCLI-Pro-1.6.0-dev.2741.dmg" length="269117306" type="application/octet-stream" sparkle:edSignature="YL3RsxMfs213a46TLcECvKZj20IGVqwTEEkL2Dpdo9/97otlpzqsHPg5hYm9orVkUWgG36hpzT4iH7BVc6UDBA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2738</title>
             <pubDate>Sun, 29 Nov 2026 03:48:40 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
