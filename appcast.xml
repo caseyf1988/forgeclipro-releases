@@ -2,6 +2,57 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2738</title>
+            <pubDate>Sun, 29 Nov 2026 03:48:40 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611290331</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2738</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2738&lt;/h2&gt;
+&lt;p&gt;Build 202611290331 · commit 7aa2291cb · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(composer): put the Mac&amp;#x27;s list limit back to 340&lt;/li&gt;
+&lt;li&gt;fix(composer): the Mac&amp;#x27;s harness and model lists take more room before they scroll&lt;/li&gt;
+&lt;li&gt;fix(smith): three Mac defects the test copy found, and the tests&amp;#x27; Mac reads&lt;/li&gt;
+&lt;li&gt;fix(smith): a card names a harness as the thread&amp;#x27;s pill names it&lt;/li&gt;
+&lt;li&gt;fix(smith): reading widths grow with the text; UI tests launch on first use&lt;/li&gt;
+&lt;li&gt;fix(composer): the harness and model panel opens into the larger room, decided as the pill is placed&lt;/li&gt;
+&lt;li&gt;fix(composer): the harness and model panel opens into the larger room&lt;/li&gt;
+&lt;li&gt;feat(agents): Codex as the loop of an agent&amp;#x27;s task, with the host&amp;#x27;s tools and the host&amp;#x27;s record&lt;/li&gt;
+&lt;li&gt;fix(picker): a harness name stays whole at large text, and wrapped rows keep air&lt;/li&gt;
+&lt;li&gt;feat(agents): the agents page opens the two lists its host offers (picker step 3b, app half, GH #772)&lt;/li&gt;
+&lt;li&gt;fix(composer): a phone shows both picker lists at once, each scrolling by itself&lt;/li&gt;
+&lt;li&gt;feat(agents): the agent host says what it could run an agent on (picker step 3b, server half, GH #772)&lt;/li&gt;
+&lt;li&gt;fix(composer): the model in use is in sight when the two lists open&lt;/li&gt;
+&lt;li&gt;fix(composer): a working Codex thread&amp;#x27;s panel says Codex is held&lt;/li&gt;
+&lt;li&gt;feat(agents): the agents say what they run on (picker step 3a, GH #772)&lt;/li&gt;
+&lt;li&gt;fix(tests): two iPhone UI tests press until the simulator answers&lt;/li&gt;
+&lt;li&gt;fix(tests): an older server&amp;#x27;s Smith is the recorded answer without its reads&lt;/li&gt;
+&lt;li&gt;feat(composer): Codex&amp;#x27;s saved model servers in the two lists (picker step 2)&lt;/li&gt;
+&lt;li&gt;fix(smith): the greeting&amp;#x27;s examples are a finger tall (GH #772)&lt;/li&gt;
+&lt;li&gt;feat(smith): the brief&amp;#x27;s server half (GH #772)&lt;/li&gt;
+&lt;li&gt;fix(tests): the suite&amp;#x27;s one red, the reply&amp;#x27;s wire fields, and the Diagnostics test&lt;/li&gt;
+&lt;li&gt;fix(smith): the brief&amp;#x27;s note fits a read&amp;#x27;s one line; the picker&amp;#x27;s popover keeps its modal tracker&lt;/li&gt;
+&lt;li&gt;feat(smith): the brief&amp;#x27;s device half, and three fixes from the iPhone UI run (GH #772)&lt;/li&gt;
+&lt;li&gt;fix(agents): a reader of a Codex or local thread is given the reply&amp;#x27;s words&lt;/li&gt;
+&lt;li&gt;feat(smith): look-ups on the device — the card, its press, and the answer brought back (GH #772)&lt;/li&gt;
+&lt;li&gt;feat(server): thread.answer reads what a sent prompt came to&lt;/li&gt;
+&lt;li&gt;feat(composer): the harness and model panel, two lists either pressed first&lt;/li&gt;
+&lt;li&gt;feat(smith): the look-up draft, a question for the web or the home network&lt;/li&gt;
+&lt;li&gt;fix(smith): Smith&amp;#x27;s bordered buttons reach the 44pt floor on iPhone and iPad&lt;/li&gt;
+&lt;li&gt;fix(smith): today&amp;#x27;s Smith work compiles; the Mac says why it adds to the calendar&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith drafts an event for the calendar (server half, GH #772)&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith reads how its own parts stand (server half, GH #772)&lt;/li&gt;
+&lt;li&gt;feat(providers): each provider says its harness and where its models come from (GH #772)&lt;/li&gt;
+&lt;li&gt;feat(smith): bills are a device&amp;#x27;s read in Smith&amp;#x27;s conversation (server half)&lt;/li&gt;
+&lt;li&gt;feat(smith): Manage is a command center of dedicated pages&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith&amp;#x27;s word opens the conversation; the conversation is home on iPhone and iPad&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2738-202611290331/ForgeCLI-Pro-1.6.0-dev.2738.dmg" length="268522304" type="application/octet-stream" sparkle:edSignature="LWuWOz4Vjz/ApLWsklBr8PL20Ymfw1FgiSHofwAt46LMCIzVoXvmv+pCNZidfnkpZQlx7SHj9fLdFXqfBf28AQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2676</title>
             <pubDate>Sat, 28 Nov 2026 12:22:13 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
