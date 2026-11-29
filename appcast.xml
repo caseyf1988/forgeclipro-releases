@@ -2,6 +2,23 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2750</title>
+            <pubDate>Sun, 29 Nov 2026 07:10:52 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611290649</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2750</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2750&lt;/h2&gt;
+&lt;p&gt;Build 202611290649 · commit c10d27b76 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(mac): a sheet names itself and the window keeps its name (GH #774)&lt;/li&gt;
+&lt;li&gt;fix(server): a page that reaches a thread&amp;#x27;s first prompt reaches its start (GH #785)&lt;/li&gt;
+&lt;li&gt;fix(app): a thread opened empty never offers earlier history (GH #785)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2750-202611290649/ForgeCLI-Pro-1.6.0-dev.2750.dmg" length="266706099" type="application/octet-stream" sparkle:edSignature="uhQ+CcnNoQ1KvegPanjrP31J7YqBkDcOdr2+GHoKqvUeYoSacOifyfHvgUGaB2JLvykeZ78KlCxxUGzVEtStAA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2745</title>
             <pubDate>Sun, 29 Nov 2026 05:34:05 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
