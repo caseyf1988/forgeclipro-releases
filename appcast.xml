@@ -2,6 +2,28 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2798</title>
+            <pubDate>Mon, 30 Nov 2026 05:08:07 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611300450</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2798</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2798&lt;/h2&gt;
+&lt;p&gt;Build 202611300450 · commit bc6f43efd · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(agents): Codex&amp;#x27;s temporary folder is each task&amp;#x27;s own; the box&amp;#x27;s /tmp check names Codex&amp;#x27;s one empty folder&lt;/li&gt;
+&lt;li&gt;fix(local-platform): the outside-tools gate&amp;#x27;s control keeps Codex&amp;#x27;s answer, so it can hold where Codex&amp;#x27;s shell runs no command&lt;/li&gt;
+&lt;li&gt;fix(local-platform): the format qualification asks for the host&amp;#x27;s own format&amp;#x27;s last mounts; record steps 1-9 of the nineteenth&lt;/li&gt;
+&lt;li&gt;feat(local-platform): Codex for agents, part 4 — placing the program, the gate in the box, giving and taking the file&lt;/li&gt;
+&lt;li&gt;fix(apple): a look-up answered on its card is read; Smith&amp;#x27;s field asks for the keyboard until it holds it&lt;/li&gt;
+&lt;li&gt;feat(kit): the box&amp;#x27;s fourth format, with one folder for Codex that a recovery keeps&lt;/li&gt;
+&lt;li&gt;feat(kit): the agents&amp;#x27; own Codex door, and the judgement for the box&amp;#x27;s Codex folder&lt;/li&gt;
+&lt;li&gt;feat(kit): the two Codex gates measure a named program, and a stage carries them&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2798-202611300450/ForgeCLI-Pro-1.6.0-dev.2798.dmg" length="269499125" type="application/octet-stream" sparkle:edSignature="Q4jucLYysgjlaBjTjAL91jCTjM8xvBPTMXI0wElAAIp9Xgdug2XrdA1m4Q9Fztco8NaZwWYg9FhzMKnHHuQbCQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2783</title>
             <pubDate>Sun, 29 Nov 2026 23:59:47 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
