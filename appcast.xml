@@ -2,6 +2,22 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2783</title>
+            <pubDate>Sun, 29 Nov 2026 23:59:47 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611292337</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2783</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2783&lt;/h2&gt;
+&lt;p&gt;Build 202611292337 · commit 4f40f483c · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a web look-up is always drafted, and its press is the permission to search&lt;/li&gt;
+&lt;li&gt;feat(agents): an agent&amp;#x27;s page chooses the harness its next tasks are prepared on&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2783-202611292337/ForgeCLI-Pro-1.6.0-dev.2783.dmg" length="269452703" type="application/octet-stream" sparkle:edSignature="BDbQJG3ypj9rkPgnCnspgXk057kjfkG2HwlAXRUe5t0PvwExsLr9GOT4glV1s9dezDmaatNxcv+JqwKM0uxcBw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2779</title>
             <pubDate>Sun, 29 Nov 2026 19:41:05 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
