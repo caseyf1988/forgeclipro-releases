@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2805</title>
+            <pubDate>Mon, 30 Nov 2026 08:22:25 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202611300805</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2805</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2805&lt;/h2&gt;
+&lt;p&gt;Build 202611300805 · commit 54869e886 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(launch): the Mac app no longer sits on an empty window after a slow start (GH #797)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2805-202611300805/ForgeCLI-Pro-1.6.0-dev.2805.dmg" length="272787733" type="application/octet-stream" sparkle:edSignature="5RDbCp+ajFZPKj02e1canhbSZLAgfSTP+eHcijMJmcThpxX2KdALniPRDvbz7MZYigm2qPkutloBEx9wTYL0Dg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2798</title>
             <pubDate>Mon, 30 Nov 2026 05:08:07 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
