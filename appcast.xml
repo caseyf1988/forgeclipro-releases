@@ -2,6 +2,42 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2929</title>
+            <pubDate>Tue, 01 Dec 2026 14:15:22 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612011342</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2929</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2929&lt;/h2&gt;
+&lt;p&gt;Build 202612011342 · commit bd7796e3e · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): finish a saved maintenance check from its conversation&lt;/li&gt;
+&lt;li&gt;feat(smith): recover a maintenance check result without redispatch&lt;/li&gt;
+&lt;li&gt;fix(smith): make household chat discoverable to paired devices&lt;/li&gt;
+&lt;li&gt;feat(smith): grant paired devices individual Home Assistant checks&lt;/li&gt;
+&lt;li&gt;fix(smith): clarify where to configure an unavailable maintenance check&lt;/li&gt;
+&lt;li&gt;feat(smith): enroll and verify Home Assistant maintenance from the app&lt;/li&gt;
+&lt;li&gt;feat(smith): add a scoped Home Assistant maintenance connector&lt;/li&gt;
+&lt;li&gt;fix(smith): check Assist readiness without probing home devices&lt;/li&gt;
+&lt;li&gt;fix(smith): report server update holds before callers ask&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve supported Assist tools in large catalogs&lt;/li&gt;
+&lt;li&gt;fix(smith): bind discovery results to the current server profile&lt;/li&gt;
+&lt;li&gt;fix(smith): open the selected question on its thread&lt;/li&gt;
+&lt;li&gt;fix(smith): show the question and full tool request before answering&lt;/li&gt;
+&lt;li&gt;fix(smith): show queue positions only when question details are complete&lt;/li&gt;
+&lt;li&gt;fix(smith): find waiting threads beyond the selected transcript&lt;/li&gt;
+&lt;li&gt;fix(smith): send input questions to their thread form&lt;/li&gt;
+&lt;li&gt;fix(smith): explain a shared unreachable server once&lt;/li&gt;
+&lt;li&gt;feat(smith): show server roles and connection settings in Manage&lt;/li&gt;
+&lt;li&gt;fix(settings): bind server switches to the selected connection and its permissions&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish chat setup from a ready agent service&lt;/li&gt;
+&lt;li&gt;fix(smith): keep Agents reachable after resuming an empty service&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2929-202612011342/ForgeCLI-Pro-1.6.0-dev.2929.dmg" length="275959396" type="application/octet-stream" sparkle:edSignature="RAdPrr3qcV/inU5BIGMDaSaWSgu3bMUfOMK2cV2Ra8Zcm+36lWof+VkxSlO4caHG3hL8u2ZAxerSBrLa5+acCA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2805</title>
             <pubDate>Mon, 30 Nov 2026 08:22:25 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
