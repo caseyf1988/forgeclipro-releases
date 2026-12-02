@@ -2,6 +2,29 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.2954</title>
+            <pubDate>Tue, 01 Dec 2026 19:17:17 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612011852</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.2954</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.2954&lt;/h2&gt;
+&lt;p&gt;Build 202612011852 · commit 2567e9655 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(composer): discover coding models across paired servers&lt;/li&gt;
+&lt;li&gt;feat(agent-access): offer verified LAN setup for remote agents&lt;/li&gt;
+&lt;li&gt;feat(smith): confirm recurring agent and project schedules in chat&lt;/li&gt;
+&lt;li&gt;fix(agent-access): discover tools from the current grant on each request&lt;/li&gt;
+&lt;li&gt;feat(models): advertise coding harness and model choices to paired clients&lt;/li&gt;
+&lt;li&gt;fix(recovery): qualify and retain measured Mini rollback boundaries&lt;/li&gt;
+&lt;li&gt;fix(composer): collapse routine model status while a thread is working&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish failed inspections from uncertain reports&lt;/li&gt;
+&lt;li&gt;fix(smith): explain Finance staging connection failures before dispatch&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.2954-202612011852/ForgeCLI-Pro-1.6.0-dev.2954.dmg" length="276084436" type="application/octet-stream" sparkle:edSignature="G9Bv9DVix6gBhFr56bQTjvL2FzHDrPuqQgpj4BQ8EJG3oLcOlumimhJozOfl3uvk3D9OfbQ20gZ9uULSu84xDw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2929</title>
             <pubDate>Tue, 01 Dec 2026 14:15:22 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
