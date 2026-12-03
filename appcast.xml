@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.3224</title>
+            <pubDate>Wed, 02 Dec 2026 23:54:55 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612022333</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.3224</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.3224&lt;/h2&gt;
+&lt;p&gt;Build 202612022333 · commit a194b56a4 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Maintenance update from the verified build.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.3224-202612022333/ForgeCLI-Pro-1.6.0-dev.3224.dmg" length="275542323" type="application/octet-stream" sparkle:edSignature="wZc8/Ji3LHR7+6TmAHiSrRc6CFCf12zi3hvmXyQCtxFdiRjHJ+6+BLEntKtV6rwpd28x6QYTY/V9jKt64PnrBw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.2954</title>
             <pubDate>Tue, 01 Dec 2026 19:17:17 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
