@@ -2,6 +2,80 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.3783</title>
+            <pubDate>Sun, 06 Dec 2026 11:44:43 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612061110</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.3783</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.3783&lt;/h2&gt;
+&lt;p&gt;Build 202612061110 · commit 2ff5ba7ca · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): answer the question behind a briefing story choice&lt;/li&gt;
+&lt;li&gt;fix(smith): explain incomplete Home Assistant integration reads&lt;/li&gt;
+&lt;li&gt;feat(smith): schedule one enrolled camera from chat&lt;/li&gt;
+&lt;li&gt;fix(smith): explain the selected story in news follow-ups&lt;/li&gt;
+&lt;li&gt;feat(smith): follow up on the exact saved integration report&lt;/li&gt;
+&lt;li&gt;feat(smith): check an enrolled Home Assistant integration without a repair&lt;/li&gt;
+&lt;li&gt;fix(smith): keep unassessed article links when a briefing has no lead&lt;/li&gt;
+&lt;li&gt;fix(smith): remember the selected story for briefing follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): pair eligible registry reads in mixed camera groups&lt;/li&gt;
+&lt;li&gt;feat(smith): answer briefing follow-ups with the cited publisher excerpt&lt;/li&gt;
+&lt;li&gt;fix(smith): recall a verified intermittent Finance sign-in response&lt;/li&gt;
+&lt;li&gt;fix(smith): complete slow camera registry inspections in bounded pairs&lt;/li&gt;
+&lt;li&gt;fix(smith): offer an individual check for a timed-out camera&lt;/li&gt;
+&lt;li&gt;fix(smith): follow Finance source catalog pages during staging and recovery&lt;/li&gt;
+&lt;li&gt;fix(smith): find displayed briefing stories by publisher&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve reader requests across overlapping windows&lt;/li&gt;
+&lt;li&gt;fix(smith): identify the failed member of Home Assistant state conditions&lt;/li&gt;
+&lt;li&gt;fix(smith): ground news ranking reasons in the cited excerpt&lt;/li&gt;
+&lt;li&gt;fix(smith): retain spoken dayparts in fractional schedule times&lt;/li&gt;
+&lt;li&gt;fix(smith): explain duplicate device names reported by Assist&lt;/li&gt;
+&lt;li&gt;perf(smith): parse each household group reading once&lt;/li&gt;
+&lt;li&gt;perf(smith): index Home Assistant device names and room aliases&lt;/li&gt;
+&lt;li&gt;fix(smith): validate every coding account before reader startup&lt;/li&gt;
+&lt;li&gt;feat(smith): return the cited article from the displayed briefing&lt;/li&gt;
+&lt;li&gt;feat(smith): answer light status questions for an enrolled room&lt;/li&gt;
+&lt;li&gt;fix(smith): keep incomplete Finance page inspections local&lt;/li&gt;
+&lt;li&gt;feat(smith): scan household reader invitations from a Mac window&lt;/li&gt;
+&lt;li&gt;fix(smith): guide owners to separately paired household checks&lt;/li&gt;
+&lt;li&gt;fix(smith): recall lessons from Home Assistant failure messages&lt;/li&gt;
+&lt;li&gt;fix(smith): recover slow camera observations within the group deadline&lt;/li&gt;
+&lt;li&gt;fix(smith): check coding account privileges before rendering reader job&lt;/li&gt;
+&lt;li&gt;feat(smith): check event drafts against device calendar availability&lt;/li&gt;
+&lt;li&gt;fix(smith): recognize unusable Finance sign-in forms&lt;/li&gt;
+&lt;li&gt;fix(smith): recognize spoken intervals for household inspections&lt;/li&gt;
+&lt;li&gt;fix(smith): count matching news coverage once before ranking&lt;/li&gt;
+&lt;li&gt;feat(smith): open verified news citations from chat&lt;/li&gt;
+&lt;li&gt;fix(smith): reconcile lost Finance staging replies from the enrolled mirror&lt;/li&gt;
+&lt;li&gt;fix(smith): keep integration sign-in repairs out of paid consultations&lt;/li&gt;
+&lt;li&gt;feat(smith): identify integration sign-in requests in Core repairs&lt;/li&gt;
+&lt;li&gt;feat(smith): open research papers by title in Apple conversations&lt;/li&gt;
+&lt;li&gt;feat(smith): find published research through a local Crossref lookup&lt;/li&gt;
+&lt;li&gt;fix(smith): guide public lookups and preserve broader research routes&lt;/li&gt;
+&lt;li&gt;feat(smith): open cited Wikipedia revisions from Apple conversations&lt;/li&gt;
+&lt;li&gt;fix(smith): verify settling macOS connectors before discovery&lt;/li&gt;
+&lt;li&gt;feat(smith): check integrations named in open Home Assistant repairs&lt;/li&gt;
+&lt;li&gt;feat(smith): read a selected Wikipedia result in chat&lt;/li&gt;
+&lt;li&gt;feat(smith): explain a news ranking from its original sources&lt;/li&gt;
+&lt;li&gt;fix(smith): verify macOS maintenance worker custody before startup preview&lt;/li&gt;
+&lt;li&gt;feat(smith): pin an existing household grant in launchd startup&lt;/li&gt;
+&lt;li&gt;feat(smith): review and save private briefing schedules on Apple clients&lt;/li&gt;
+&lt;li&gt;feat(smith): draft recurring private public-news briefings in chat&lt;/li&gt;
+&lt;li&gt;feat(smith): open private scheduled briefings in Apple history&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve product identity and event timing in local briefings&lt;/li&gt;
+&lt;li&gt;feat(smith): save recurring local news briefings in private schedule history&lt;/li&gt;
+&lt;li&gt;feat(smith): look up public reference topics without model tokens&lt;/li&gt;
+&lt;li&gt;fix(smith): check each news claim against its cited source locally&lt;/li&gt;
+&lt;li&gt;feat(smith): research daily public news with the local model&lt;/li&gt;
+&lt;li&gt;feat(smith): prepare dated public news questions for web research&lt;/li&gt;
+&lt;li&gt;fix(smith): keep model-read playback out of subsequent dialogue&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.3783-202612061110/ForgeCLI-Pro-1.6.0-dev.3783.dmg" length="276616269" type="application/octet-stream" sparkle:edSignature="3Jr5BYFLQ2fDJAcwdDKgYlY65BTwprhWld4TZSBbIsbS07aAZzzcVvCE186uZ53e2ONOL5/70AWU17gZrsYnCw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.3224</title>
             <pubDate>Wed, 02 Dec 2026 23:54:55 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
