@@ -2,6 +2,24 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4035</title>
+            <pubDate>Tue, 08 Dec 2026 13:36:19 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612081312</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4035</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4035&lt;/h2&gt;
+&lt;p&gt;Build 202612081312 · commit 5465d2222 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): keep the maintenance socket out of server state; corrections on one generic wire&lt;/li&gt;
+&lt;li&gt;feat(smith): name each open Home Assistant repair by integration and kind&lt;/li&gt;
+&lt;li&gt;fix(smith): reach Home Assistant on a private address when its name offers link-local first&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4035-202612081312/ForgeCLI-Pro-1.6.0-dev.4035.dmg" length="278634897" type="application/octet-stream" sparkle:edSignature="osSSadcAWuTmaOzE1Ra2DQQ++j0B29nEOgRNA+tOWVUU4g2GAabmx2DieTjM5EvEXAg+rKi+S/KDeqNJ9ODDCw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4028</title>
             <pubDate>Tue, 08 Dec 2026 10:28:56 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
