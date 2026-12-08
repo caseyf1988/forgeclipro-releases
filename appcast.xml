@@ -2,6 +2,36 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4028</title>
+            <pubDate>Tue, 08 Dec 2026 10:28:56 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612081008</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4028</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4028&lt;/h2&gt;
+&lt;p&gt;Build 202612081008 · commit 6ce37986b · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(apple): track every Smith dialog as modal; bring three stale unit tests back to the source&lt;/li&gt;
+&lt;li&gt;fix(smith): make the in-app Home Assistant connection hold up in use&lt;/li&gt;
+&lt;li&gt;feat(smith): connect Home Assistant maintenance from the app, no terminal&lt;/li&gt;
+&lt;li&gt;feat(smith): show a verified frontier reply on the consultation page&lt;/li&gt;
+&lt;li&gt;fix(smith): verify sustained output after intermittent faults&lt;/li&gt;
+&lt;li&gt;feat(smith): package isolated Linux reader account and private home setup&lt;/li&gt;
+&lt;li&gt;feat(smith): compare enrolled peers in one household incident read&lt;/li&gt;
+&lt;li&gt;feat(smith): distinguish recent warnings from earlier Home Assistant errors&lt;/li&gt;
+&lt;li&gt;feat(smith): guide backup recovery rehearsals and verify restored Core startup&lt;/li&gt;
+&lt;li&gt;fix(smith): answer conversational news summaries from public sources&lt;/li&gt;
+&lt;li&gt;fix(smith): retain Finance build comparisons across restarts&lt;/li&gt;
+&lt;li&gt;feat(smith): correlate named integration setup with enrolled log evidence&lt;/li&gt;
+&lt;li&gt;feat(apple): review integration log scope for Smith schedules&lt;/li&gt;
+&lt;li&gt;feat(smith): report enrolled integration log counts with scoped schedule consent&lt;/li&gt;
+&lt;li&gt;fix(smith): follow linked faults on disabled cameras&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve schedule confirmations across windows&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4028-202612081008/ForgeCLI-Pro-1.6.0-dev.4028.dmg" length="278825031" type="application/octet-stream" sparkle:edSignature="LR9Tnt9i1alequ9Q3rHB0feBr4BcYGYOEyba9XGHOQS0csUmCr896wGG0vIj/lBtvUlIVVLYTvwiRJpQtPTMDg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.3783</title>
             <pubDate>Sun, 06 Dec 2026 11:44:43 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
