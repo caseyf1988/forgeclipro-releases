@@ -2,6 +2,30 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4079</title>
+            <pubDate>Wed, 09 Dec 2026 13:06:37 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612091228</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4079</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4079&lt;/h2&gt;
+&lt;p&gt;Build 202612091228 · commit c6346453c · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(server): a managed server&amp;#x27;s helpers keep its data layout too (#808)&lt;/li&gt;
+&lt;li&gt;feat(smith): the update list offers a review of each install it can make (GH #806)&lt;/li&gt;
+&lt;li&gt;feat(smith): say where to sign in when a repair about the sign-in outlasts a reload&lt;/li&gt;
+&lt;li&gt;feat(smith): replace the Home Assistant token without disconnecting&lt;/li&gt;
+&lt;li&gt;fix(smith): connector archives hold every module their workers import&lt;/li&gt;
+&lt;li&gt;feat(smith): camera checks on the Home Assistant connection made in the app (GH #810)&lt;/li&gt;
+&lt;li&gt;feat(smith): a reload&amp;#x27;s answer says whether the repair itself went&lt;/li&gt;
+&lt;li&gt;feat(smith): a repairs finding offers its own reload, and a reload accepts the shown name (GH #806)&lt;/li&gt;
+&lt;li&gt;fix(server): a managed server refuses a first-use data layout change instead of failing its next start (GH #808)&lt;/li&gt;
+&lt;li&gt;fix(smith): report times read on the household clock; a &amp;quot;not found&amp;quot; reload says nothing changed (GH #806)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4079-202612091228/ForgeCLI-Pro-1.6.0-dev.4079.dmg" length="278381294" type="application/octet-stream" sparkle:edSignature="WS7RbKKfE1naffcBh7m9PXPCxpQhyg87HSKAdzjcUZ7JrA/Py3jAT2B/pBOfuW8D/RTaB5oXoHQOho86fGqFBQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4060</title>
             <pubDate>Tue, 08 Dec 2026 21:50:46 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
