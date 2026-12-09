@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4057</title>
+            <pubDate>Tue, 08 Dec 2026 19:34:43 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612081915</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4057</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4057&lt;/h2&gt;
+&lt;p&gt;Build 202612081915 · commit a6a0f8258 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): the home server&amp;#x27;s own Finance connection; Manage › Home pages rebuilt&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4057-202612081915/ForgeCLI-Pro-1.6.0-dev.4057.dmg" length="279746702" type="application/octet-stream" sparkle:edSignature="3WKvoq8xZG7Aj81vwF2dUDlSpJx1hc13sZWnvlTOuWkOVZ53cnb4et1855iTwTAQK9r69jmyUjLdWcOEixb7Cg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4053</title>
             <pubDate>Tue, 08 Dec 2026 17:04:04 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
