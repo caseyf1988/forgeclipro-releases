@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4092</title>
+            <pubDate>Wed, 09 Dec 2026 16:53:54 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612091640</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4092</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4092&lt;/h2&gt;
+&lt;p&gt;Build 202612091640 · commit 4d1d50276 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): &amp;quot;How is Home Assistant doing?&amp;quot; answers with repairs and updates (GH #813)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4092-202612091640/ForgeCLI-Pro-1.6.0-dev.4092.dmg" length="277693611" type="application/octet-stream" sparkle:edSignature="BAQ8bTEbSyuM/4dxEyPd026P4GP8PhTgQhtVtoVz1IdBvRTOqkjwViBpjlRdBQMcg6b5tF39R8H2TCZLDqJUDQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4089</title>
             <pubDate>Wed, 09 Dec 2026 16:09:46 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
