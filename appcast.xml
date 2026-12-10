@@ -2,6 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4103</title>
+            <pubDate>Wed, 09 Dec 2026 19:50:19 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612091927</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4103</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4103&lt;/h2&gt;
+&lt;p&gt;Build 202612091927 · commit ff44bd96e · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): one allowlisted check that a saved model server is turned on&lt;/li&gt;
+&lt;li&gt;feat(smith): the advisor is Smith&amp;#x27;s own model, on the model machine&lt;/li&gt;
+&lt;li&gt;feat(smith): plain words reach Home Assistant actions through Smith&amp;#x27;s model&lt;/li&gt;
+&lt;li&gt;fix(composer): notices beside the pill say harness, as the pill does (GH #788 first pass)&lt;/li&gt;
+&lt;li&gt;feat(hosts): a standalone server host can retire old update operations, kits and backups (GH #773)&lt;/li&gt;
+&lt;li&gt;fix(kit): the worker stage holds what its files import; the source graph accepts the release key&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4103-202612091927/ForgeCLI-Pro-1.6.0-dev.4103.dmg" length="277736394" type="application/octet-stream" sparkle:edSignature="LN6HM3KMtDP3I6d481n72cLvalTvV4uBOUZ4h/bxlQC4Uu8sV2AaDS5wfbtP6WL19pYnByzLz64J0nRtc2CWCg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4092</title>
             <pubDate>Wed, 09 Dec 2026 16:53:54 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
