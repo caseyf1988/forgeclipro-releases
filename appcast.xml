@@ -2,6 +2,24 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4107</title>
+            <pubDate>Wed, 09 Dec 2026 20:44:22 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612092030</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4107</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4107&lt;/h2&gt;
+&lt;p&gt;Build 202612092030 · commit 783ef5b80 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a turn that runs out of time says so&lt;/li&gt;
+&lt;li&gt;feat(smith): plain words about the finance app reach its own checks&lt;/li&gt;
+&lt;li&gt;feat(smith): plain words about the advisor reach Smith&amp;#x27;s memory answers&lt;/li&gt;
+&lt;li&gt;fix(hosts): retention always keeps the refused control build; plan the 4103 host updates&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4107-202612092030/ForgeCLI-Pro-1.6.0-dev.4107.dmg" length="275277514" type="application/octet-stream" sparkle:edSignature="fSs8Cvo6CT/GIfG4J7vudY8oLxh97PPOBdxL0ijtAc3tfQRvebJNAAKBOsNrps/rjY2VFZr7LoA06Q8QAipZAg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4103</title>
             <pubDate>Wed, 09 Dec 2026 19:50:19 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
