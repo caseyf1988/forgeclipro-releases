@@ -2,6 +2,31 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4123</title>
+            <pubDate>Thu, 10 Dec 2026 07:19:55 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612100701</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4123</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4123&lt;/h2&gt;
+&lt;p&gt;Build 202612100701 · commit 00fa1c3cf · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a status question gets its check, never a change review&lt;/li&gt;
+&lt;li&gt;feat(smith): add a monthly bill in plain words (bill phrasing 3)&lt;/li&gt;
+&lt;li&gt;fix(smith): advisor-memory answers suggest plain words too&lt;/li&gt;
+&lt;li&gt;fix(smith): Smith&amp;#x27;s answers suggest plain words, not sentences to copy&lt;/li&gt;
+&lt;li&gt;fix(smith): an administrator&amp;#x27;s ordinary turn never says Smith cannot do its own work&lt;/li&gt;
+&lt;li&gt;fix(smith): plain words about the house reach Smith&amp;#x27;s choice of action&lt;/li&gt;
+&lt;li&gt;fix(apple): Settings&amp;#x27; menus take a choice while a thread streams (GH #779 item 4)&lt;/li&gt;
+&lt;li&gt;fix(apple): Settings stops redrawing on every thread change (GH #779 item 4, partly)&lt;/li&gt;
+&lt;li&gt;fix(apple): schedule editor menus take a choice while threads change (#779)&lt;/li&gt;
+&lt;li&gt;fix(smith): time spent choosing a route comes off the turn&amp;#x27;s deadline&lt;/li&gt;
+&lt;li&gt;feat(smith): recurring Home Assistant checks in plain words&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4123-202612100701/ForgeCLI-Pro-1.6.0-dev.4123.dmg" length="269439805" type="application/octet-stream" sparkle:edSignature="KZlke3xc/Bcc0/Fq/ms5tcaQ9uuceMo6v4hFQL3zJdlHUBbKcTwtx5H/oNmUc8zvIX/mt3VOOofX/Qq3mvEqBQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4107</title>
             <pubDate>Wed, 09 Dec 2026 20:44:22 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
