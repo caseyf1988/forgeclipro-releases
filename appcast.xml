@@ -2,6 +2,31 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4159</title>
+            <pubDate>Thu, 10 Dec 2026 16:40:17 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612101626</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4159</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4159&lt;/h2&gt;
+&lt;p&gt;Build 202612101626 · commit 898345002 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): follow-ups joined by &amp;quot;and&amp;quot;; &amp;quot;remember about it&amp;quot; finds what it points at&lt;/li&gt;
+&lt;li&gt;fix(smith): &amp;quot;should I&amp;quot; is a question; weekly-on-a-day schedules; due day with its recurrence&lt;/li&gt;
+&lt;li&gt;fix(smith): take a change named after &amp;quot;go ahead&amp;quot;, keep the kind word out of the name&lt;/li&gt;
+&lt;li&gt;fix(hosts): retention purge removes a read-only prepared runtime (GH #773)&lt;/li&gt;
+&lt;li&gt;fix(smith): reader setup help answers everyday phrasings&lt;/li&gt;
+&lt;li&gt;fix(smith): lookup help asks in plain words, not quoted sentences&lt;/li&gt;
+&lt;li&gt;fix(smith): setup guidance asks in plain words, not quoted sentences&lt;/li&gt;
+&lt;li&gt;feat(smith): &amp;quot;how do I test it?&amp;quot; after the backup check gives the steps&lt;/li&gt;
+&lt;li&gt;feat(smith): &amp;quot;yes&amp;quot; to &amp;quot;Do you mean the earlier schedule draft?&amp;quot; shows it&lt;/li&gt;
+&lt;li&gt;feat(smith): a camera answer offers its reload in plain words&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4159-202612101626/ForgeCLI-Pro-1.6.0-dev.4159.dmg" length="278740515" type="application/octet-stream" sparkle:edSignature="AQq22Iug/V5nggSKcQMCn/RnFE3pzsp4NJ9ypeaXP515xUygSUkESGoFMRXA0kHzA4DUlgnsG0+qRczEk2QdCA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4140</title>
             <pubDate>Thu, 10 Dec 2026 13:35:46 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
