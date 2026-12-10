@@ -2,6 +2,25 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4133</title>
+            <pubDate>Thu, 10 Dec 2026 11:53:59 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612101130</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4133</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4133&lt;/h2&gt;
+&lt;p&gt;Build 202612101130 · commit 44360e329 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): the rest of Home Assistant&amp;#x27;s checks in plain words&lt;/li&gt;
+&lt;li&gt;feat(smith): monthly bill changes in plain words&lt;/li&gt;
+&lt;li&gt;feat(smith): follow-ups know what Smith just did&lt;/li&gt;
+&lt;li&gt;feat(smith): no keyword gate before Smith&amp;#x27;s action chooser&lt;/li&gt;
+&lt;li&gt;fix(779): steady hosts ignore trait collections that change no trait&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4133-202612101130/ForgeCLI-Pro-1.6.0-dev.4133.dmg" length="278856338" type="application/octet-stream" sparkle:edSignature="RVkLL/vo/bjeHp4AAQO821Phv/tDAgpr2L6Q9qC63tNHW7qA3UFs2d892FlbfgIAVOKhhIj2BUPu2l+CvYeBBA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4123</title>
             <pubDate>Thu, 10 Dec 2026 07:19:55 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
