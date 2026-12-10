@@ -2,6 +2,23 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4140</title>
+            <pubDate>Thu, 10 Dec 2026 13:35:46 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612101311</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4140</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4140&lt;/h2&gt;
+&lt;p&gt;Build 202612101311 · commit e387abf92 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): &amp;quot;yes, install it&amp;quot; asks for the change Smith just offered&lt;/li&gt;
+&lt;li&gt;feat(smith): saved guidance reopens from more natural follow-ups&lt;/li&gt;
+&lt;li&gt;feat(smith): check one camera by its everyday name&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4140-202612101311/ForgeCLI-Pro-1.6.0-dev.4140.dmg" length="280139613" type="application/octet-stream" sparkle:edSignature="GV2p+V47KMlFgiOX6neHhc0f+3eZZ4JmSonCy11k+wzw5tMgeRudtzDmUIl7kqj2ogoHbTw2xqFaLG+ObHeWAg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4133</title>
             <pubDate>Thu, 10 Dec 2026 11:53:59 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
