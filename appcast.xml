@@ -2,6 +2,31 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4207</title>
+            <pubDate>Fri, 11 Dec 2026 18:32:22 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612111812</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4207</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4207&lt;/h2&gt;
+&lt;p&gt;Build 202612111812 · commit 6b36908bc · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a yes to a look-up never ends on &amp;quot;choose a project&amp;quot;; on-screen tests for the conversation&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith does schedule changes and look-ups in the conversation&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith carries long house work on in parts&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith works on the house in its own steps&lt;/li&gt;
+&lt;li&gt;feat(smith): pause, resume or remove a schedule in plain words (#396)&lt;/li&gt;
+&lt;li&gt;fix(household): answer a setup with many chosen devices (GH #826)&lt;/li&gt;
+&lt;li&gt;feat(smith): answer &amp;quot;when am I free this week&amp;quot; from the calendar it read&lt;/li&gt;
+&lt;li&gt;feat(smith): read the calendar and the reminders; keep answering a long conversation&lt;/li&gt;
+&lt;li&gt;feat(smith): run a Home Assistant script by its name (&amp;quot;Lock up&amp;quot;)&lt;/li&gt;
+&lt;li&gt;feat(household): set the thermostat and control what is playing, in plain words&lt;/li&gt;
+&lt;li&gt;fix(smith): plainer questions, bills read before answering, scene words go home&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4207-202612111812/ForgeCLI-Pro-1.6.0-dev.4207.dmg" length="281029045" type="application/octet-stream" sparkle:edSignature="AFCzFrRpJB2wn8XAmfnMSDuITqEHVzx5jeOlZB+icInpB8cawQkkN8tgqOlTSCGktyzFwA7XZZ0R8YqhWzGWAA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4190</title>
             <pubDate>Fri, 11 Dec 2026 07:58:53 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
