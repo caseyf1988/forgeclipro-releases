@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.4736</title>
+            <pubDate>Thu, 17 Dec 2026 14:47:34 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612171432</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.4736</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.4736&lt;/h2&gt;
+&lt;p&gt;Build 202612171432 · commit 026207942 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Maintenance update from the verified build.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.4736-202612171432/ForgeCLI-Pro-1.6.0-dev.4736.dmg" length="279936277" type="application/octet-stream" sparkle:edSignature="bFI/JgSaIku9aJNKI7Cz9EwxRIwt8vMb9CK68nL2NN9d6uQ7d0Ef26VSLNsKX/yApWCoKKIY1hLb2iY0WgwyAA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4496</title>
             <pubDate>Tue, 15 Dec 2026 12:15:05 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
