@@ -2,6 +2,80 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.5051</title>
+            <pubDate>Sun, 20 Dec 2026 22:55:30 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612202231</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.5051</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.5051&lt;/h2&gt;
+&lt;p&gt;Build 202612202231 · commit 428f7b5e4 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): check draft changes against the enrolled Home Assistant schemas&lt;/li&gt;
+&lt;li&gt;feat(smith): connect approved Home Assistant source to conversation and verified dashboard saves&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish verified history from remaining Home updates&lt;/li&gt;
+&lt;li&gt;feat(smith): let paired owners review pending Home updates from the conversation&lt;/li&gt;
+&lt;li&gt;fix(smith): recover the remaining update reviews after a delayed result&lt;/li&gt;
+&lt;li&gt;fix(smith): recover unbound update questions into review-only tool calls&lt;/li&gt;
+&lt;li&gt;feat(smith): report verified version counts to the original update requester&lt;/li&gt;
+&lt;li&gt;fix(smith): reconcile delayed Home update versions without retrying&lt;/li&gt;
+&lt;li&gt;fix(smith): retain verified batch totals beyond the dialogue window&lt;/li&gt;
+&lt;li&gt;fix(smith): carry delegated Home updates through the paired review loop&lt;/li&gt;
+&lt;li&gt;fix(smith): independently check disputed intermediate results across edits&lt;/li&gt;
+&lt;li&gt;fix(smith): show scaled operands before checking revised totals&lt;/li&gt;
+&lt;li&gt;fix(smith): carry verified openings across visible capacity follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): verify contiguous time windows and preserve buffers on revisions&lt;/li&gt;
+&lt;li&gt;fix(smith): reconsider missing records on supplied outcome questions&lt;/li&gt;
+&lt;li&gt;fix(smith): ground state questions and limit searches after corroboration&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve evidence explanations across work-list follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): keep outcome uncertainty through source and evidence checks&lt;/li&gt;
+&lt;li&gt;fix(smith): keep hypothetical examples out of private list recovery&lt;/li&gt;
+&lt;li&gt;fix(smith): keep private list context out of explanations and hypothetical follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish job destinations from project activity across reads&lt;/li&gt;
+&lt;li&gt;fix(smith): keep calendar and jobs on the same morning across follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): separate schedule status from execution across repeated reads&lt;/li&gt;
+&lt;li&gt;fix(smith): bind budget follow-ups to a fresh single bill before comparing amounts&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish a supplied report from a fresh personal lookup&lt;/li&gt;
+&lt;li&gt;fix(smith): use supplied identifiers before speculative personal searches&lt;/li&gt;
+&lt;li&gt;fix(smith): retain corrected observations across follow-up questions&lt;/li&gt;
+&lt;li&gt;fix(smith): recognize resolve requests for all pending Home Assistant updates&lt;/li&gt;
+&lt;li&gt;fix(smith): apply amendments to visible records without guessing a personal source&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish event references from amounts in clock evidence&lt;/li&gt;
+&lt;li&gt;fix(smith): keep evidence follow-ups from triggering unrelated personal searches&lt;/li&gt;
+&lt;li&gt;fix(smith): separate follow-up comparisons from earlier worksheet verdicts&lt;/li&gt;
+&lt;li&gt;fix(smith): retain source-bound amounts alongside availability limits&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish reported quantities from confirmed availability&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck disputed comparisons before recommending a choice&lt;/li&gt;
+&lt;li&gt;fix(smith): ask for actual quantities before accepting capacity calculations&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish elapsed time, missing inputs and observed outcomes&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish late observations from confirmed failure&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck changed quantities, group counts and reversed balances&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish recurring starts tomorrow from the next planned start&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish schedule plans from run evidence and match job filters together&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve context when reassessing user reports and pin the four-model comparison&lt;/li&gt;
+&lt;li&gt;fix(smith): check additional arithmetic claims and keep evidence questions scoped&lt;/li&gt;
+&lt;li&gt;fix(smith): keep method questions and declined reads out of list recovery&lt;/li&gt;
+&lt;li&gt;fix(smith): filter job starts before ranking and preserve the scope of follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve verified calendar bounds when answering from conversation&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve source scope across time changes and verify next-day job matches&lt;/li&gt;
+&lt;li&gt;fix(smith): align job questions with source evidence and retain counts through correction&lt;/li&gt;
+&lt;li&gt;fix(smith): verify schedule windows and keep appointment checks on the calendar&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish missing starts and delivery questions from plan order and due times&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish a known job with no run record from a missing job&lt;/li&gt;
+&lt;li&gt;feat(smith): look at the jobs too when asked what is ahead; a day bounded by a clock stands&lt;/li&gt;
+&lt;li&gt;feat(local platform): Mistral 5 Nano as two comparison rows on a later llama.cpp image&lt;/li&gt;
+&lt;li&gt;feat(local platform): Qwen 4 35B A3B as three comparison rows on the image already pulled; the engine is told the startup limit&lt;/li&gt;
+&lt;li&gt;fix(smith): the spending-history answer names no one&amp;#x27;s own finance app; the shipped server is held to the app&amp;#x27;s privacy check in the test family&lt;/li&gt;
+&lt;li&gt;feat(kit): Glimmer 1.5 as a comparison candidate on its own pinned engine image; the plan&lt;/li&gt;
+&lt;li&gt;fix(smith): check limited rate effects and replan rejected unit counts&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck spoken time intervals and carry missing durations into follow-ups&lt;/li&gt;
+&lt;li&gt;fix(smith): keep unsolicited assistant signatures out of original drafts&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.5051-202612202231/ForgeCLI-Pro-1.6.0-dev.5051.dmg" length="283798362" type="application/octet-stream" sparkle:edSignature="MFeqGJvk7NsFsmHlRrOf2W8Yof3JngQusCQjRFbrX60UNb0xmVZ2880nOR5zAkuDtnqIJLKTwL1LWyotD+PkAw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.4736</title>
             <pubDate>Thu, 17 Dec 2026 14:47:34 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
