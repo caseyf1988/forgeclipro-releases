@@ -2,6 +2,80 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.5298</title>
+            <pubDate>Tue, 22 Dec 2026 06:36:55 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612220614</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.5298</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.5298&lt;/h2&gt;
+&lt;p&gt;Build 202612220614 · commit fb28f6ced · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): name a month&amp;#x27;s Mondays when a Monday of it is asked about&lt;/li&gt;
+&lt;li&gt;fix(smith): a watch tells what it found without saying it looked late&lt;/li&gt;
+&lt;li&gt;fix(smith): say which dates a named week, weekend or month is, and answer a what-if&lt;/li&gt;
+&lt;li&gt;feat(local agent): a command may run up to ten minutes when asked, and says what to do when cut short&lt;/li&gt;
+&lt;li&gt;fix(local agent): a tool argument under a near name is read, asked for or said, never dropped&lt;/li&gt;
+&lt;li&gt;fix(smith): ask once about a list of updates, and leave nothing asked when it is done&lt;/li&gt;
+&lt;li&gt;fix(smith): say when it is set up what looking after something can&amp;#x27;t do by itself&lt;/li&gt;
+&lt;li&gt;feat(smith): list jobs in the order they next start, and say where a project&amp;#x27;s jobs are&lt;/li&gt;
+&lt;li&gt;feat(agent): the finish check goes through the written rules the turn read&lt;/li&gt;
+&lt;li&gt;feat(smith): show saved away reports across Apple devices&lt;/li&gt;
+&lt;li&gt;fix(smith): install Home Assistant Core whatever the house calls it, and say in the question what is left out&lt;/li&gt;
+&lt;li&gt;fix: say a held change once, keep the end they said, and know Core by its name here&lt;/li&gt;
+&lt;li&gt;fix: tell the coding agent when a cut-off answer lost its call&lt;/li&gt;
+&lt;li&gt;fix(smith): settle a plain yes in code and never claim a held change is done&lt;/li&gt;
+&lt;li&gt;fix(package): the server package holds the source it has grown to&lt;/li&gt;
+&lt;li&gt;fix(smith): work that repeats becomes a schedule, not one task for an agent&lt;/li&gt;
+&lt;li&gt;fix(smith): a question isn&amp;#x27;t handed off, and shorter private notes&lt;/li&gt;
+&lt;li&gt;feat(smith): the core moves a slow opening by its own timing&lt;/li&gt;
+&lt;li&gt;fix(smith): a question is answered, not handed over, and jobs don&amp;#x27;t fill an afternoon&lt;/li&gt;
+&lt;li&gt;fix(smith): a held change is asked once, without a second &amp;quot;say yes&amp;quot; before it&lt;/li&gt;
+&lt;li&gt;fix(smith): read the open connection&amp;#x27;s projects only where one is open&lt;/li&gt;
+&lt;li&gt;fix(smith): beside a held change, still answer what was asked&lt;/li&gt;
+&lt;li&gt;fix(smith): prepare waiting updates with the repairs, and ask &amp;quot;Shall I?&amp;quot; once&lt;/li&gt;
+&lt;li&gt;fix(smith): a question about a change is answered and offered, never carried out&lt;/li&gt;
+&lt;li&gt;feat(smith): project names are known, a failing reading leads to its repair, one device meant is one device&lt;/li&gt;
+&lt;li&gt;fix(smith): retain deterministic reads without a model&lt;/li&gt;
+&lt;li&gt;feat(smith): use open core by default&lt;/li&gt;
+&lt;li&gt;feat(smith): the answer appears as it is written, and what was asked for is seen through&lt;/li&gt;
+&lt;li&gt;fix(assist): preserve call replay within its conversation&lt;/li&gt;
+&lt;li&gt;feat(local agent): a turn that changed files is checked once before it ends&lt;/li&gt;
+&lt;li&gt;feat(smith): a speaker in the home is answered by Smith&amp;#x27;s open core&lt;/li&gt;
+&lt;li&gt;feat(smith): newest open core as a shared base for side-by-side work&lt;/li&gt;
+&lt;li&gt;fix(local agent): a patch that reports success leaves the text its diff describes&lt;/li&gt;
+&lt;li&gt;fix(local agent): edits say what they changed, and never change what was not asked&lt;/li&gt;
+&lt;li&gt;fix(agent access): queue a message that names no harness on the thread&amp;#x27;s own choice&lt;/li&gt;
+&lt;li&gt;fix(smith): keep named thread status bound to current evidence after a schedule detour&lt;/li&gt;
+&lt;li&gt;fix(smith): retain installation timing limits in checked Home answers&lt;/li&gt;
+&lt;li&gt;fix(smith): keep verified Home inventories usable for a narrower follow-up&lt;/li&gt;
+&lt;li&gt;fix(smith): say the outcome of a verified integration recheck once&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck integration status without unrelated tool offers&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish current integration health from an earlier repair&lt;/li&gt;
+&lt;li&gt;fix(smith): verify renewed status questions against fresh phone results&lt;/li&gt;
+&lt;li&gt;fix(smith): keep Core uncertainty visible on direct progress checks&lt;/li&gt;
+&lt;li&gt;fix(smith): check unanswered device handoffs beyond visible conversation&lt;/li&gt;
+&lt;li&gt;fix(smith): a model cannot add a reminder or event again by itself&lt;/li&gt;
+&lt;li&gt;fix(smith): verify interrupted update results before reporting success&lt;/li&gt;
+&lt;li&gt;fix(smith): close changed update batches and report verified progress&lt;/li&gt;
+&lt;li&gt;fix(smith): verify calendar changes against the same bounded lookup&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck update inventory after interrupted batch progress&lt;/li&gt;
+&lt;li&gt;fix(smith): recover lost automatic replies without repeating hidden instructions&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve update outcomes across progress questions and disconnects&lt;/li&gt;
+&lt;li&gt;fix(smith): recheck the last update receipt without resuming the batch&lt;/li&gt;
+&lt;li&gt;fix(smith): verify device state after power commands without replaying them&lt;/li&gt;
+&lt;li&gt;fix(smith): ask which draft target to change and bind the answer to that revision&lt;/li&gt;
+&lt;li&gt;fix(smith): ground follow-up edits in the last successful draft step&lt;/li&gt;
+&lt;li&gt;fix(smith): distinguish earlier source receipts from new requests and guide native card edits&lt;/li&gt;
+&lt;li&gt;fix(smith): restore approved tools and keep procedural advice separate from live work&lt;/li&gt;
+&lt;li&gt;fix(smith): assess implied update scope and preserve blocked clarifications&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve update exclusions across individual and batch proposals&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.5298-202612220614/ForgeCLI-Pro-1.6.0-dev.5298.dmg" length="278935357" type="application/octet-stream" sparkle:edSignature="aLBBrG/xGA7TkcwusgR1JT2N1vt70VF4YQvQn9ZzDk7uc6HM9/Xbm26ZqrASQSluHUOj66DdoEiLsz+rQwDFBg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.5051</title>
             <pubDate>Sun, 20 Dec 2026 22:55:30 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
