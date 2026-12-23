@@ -2,6 +2,74 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.5557</title>
+            <pubDate>Wed, 23 Dec 2026 18:55:58 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612231833</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.5557</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.5557&lt;/h2&gt;
+&lt;p&gt;Build 202612231833 · commit 13da6b42b · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): look up no town that nobody named&lt;/li&gt;
+&lt;li&gt;fix(smith): keep the thing itself on its day, and treat a cold room as a cold room&lt;/li&gt;
+&lt;li&gt;feat(smith): pick the small things and say so; put each thing where it belongs&lt;/li&gt;
+&lt;li&gt;feat(smith): hold nothing back for a condition they never gave, add every hour they asked for, and keep a choice theirs&lt;/li&gt;
+&lt;li&gt;feat(smith): an answer that has just come in is not read again&lt;/li&gt;
+&lt;li&gt;feat(smith): a plain request isn&amp;#x27;t talked out of by an older check&lt;/li&gt;
+&lt;li&gt;feat(smith): what was asked for is done, not offered back, and a yes keeps what it was to&lt;/li&gt;
+&lt;li&gt;fix(smith): looking the house over and putting it right is one request, and &amp;quot;the others on Sunday&amp;quot; are left&lt;/li&gt;
+&lt;li&gt;fix(smith): a question is answered and nothing is switched on it, and a yes to nothing does nothing again&lt;/li&gt;
+&lt;li&gt;fix(smith): no question where the answer is Smith&amp;#x27;s to find: who runs it, whose files, how long the way is&lt;/li&gt;
+&lt;li&gt;fix(smith): put right what fresh assignments turned up: a named agent&amp;#x27;s task, days with their own hours, how many to keep&lt;/li&gt;
+&lt;li&gt;fix(smith): say plainly when a house check has no connection, not the operator&amp;#x27;s setup note&lt;/li&gt;
+&lt;li&gt;fix: don&amp;#x27;t promise to watch an inbox Smith cannot read&lt;/li&gt;
+&lt;li&gt;fix: a shopping reminder names the things again&lt;/li&gt;
+&lt;li&gt;feat(smith): asked what it can do, Smith is told what it has here&lt;/li&gt;
+&lt;li&gt;feat(smith): what stands in a stretch of the day they named is worked out by code&lt;/li&gt;
+&lt;li&gt;fix(smith): a watch over the house does not look things up outside at every look&lt;/li&gt;
+&lt;li&gt;fix: Smith adds a plainly told nudge at once, lets go of what is scrapped, and never stops at “let me look”&lt;/li&gt;
+&lt;li&gt;fix: Smith carries on what was turned back, moves what is swapped, and says which one is still going&lt;/li&gt;
+&lt;li&gt;fix: Smith remembers saying the bills could not be read&lt;/li&gt;
+&lt;li&gt;fix(smith): read a tool call written out as words as the call, never show its marks&lt;/li&gt;
+&lt;li&gt;fix(smith): preserve public search order past abandoned waiter&lt;/li&gt;
+&lt;li&gt;fix(smith): skip news items with impossible dates&lt;/li&gt;
+&lt;li&gt;fix(smith): reject impossible days in public readings&lt;/li&gt;
+&lt;li&gt;fix(smith): keep impossible rate dates local&lt;/li&gt;
+&lt;li&gt;fix(smith): release searches abandoned while queued&lt;/li&gt;
+&lt;li&gt;fix(smith): end stalled feed reads and permit retry&lt;/li&gt;
+&lt;li&gt;fix(smith): end abandoned exchange reads&lt;/li&gt;
+&lt;li&gt;fix(smith): end abandoned weather reads&lt;/li&gt;
+&lt;li&gt;fix(smith): release abandoned public searches&lt;/li&gt;
+&lt;li&gt;fix(smith): release abandoned map reads before next question&lt;/li&gt;
+&lt;li&gt;fix(smith): reject impossible or future exchange dates&lt;/li&gt;
+&lt;li&gt;fix(smith): keep valid map places beside malformed rows&lt;/li&gt;
+&lt;li&gt;fix(smith): remove encoded feed markup before model read&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith reads the day&amp;#x27;s news from newsrooms&amp;#x27; public feeds&lt;/li&gt;
+&lt;li&gt;fix(smith): tell old app recurrence refusal without false completion&lt;/li&gt;
+&lt;li&gt;fix(smith): park scheduled home acts across older server rollback&lt;/li&gt;
+&lt;li&gt;fix(assist): retain safe authored tool refusals&lt;/li&gt;
+&lt;li&gt;fix(assist): keep tool exception details out of Smith&lt;/li&gt;
+&lt;li&gt;fix(smith): separate voice context by speaking device&lt;/li&gt;
+&lt;li&gt;fix: settle a tool call&amp;#x27;s slip of form in code instead of another round&lt;/li&gt;
+&lt;li&gt;fix(smith): a waiting question holds nothing else up, findings are told once&lt;/li&gt;
+&lt;li&gt;feat(smith): know-how first, jobs run on request, whole requests carried out&lt;/li&gt;
+&lt;li&gt;feat(smith): promise a look only where something could show it&lt;/li&gt;
+&lt;li&gt;feat(smith): ask first when something is wanted, and keep hours honest&lt;/li&gt;
+&lt;li&gt;fix(smith): keep one message within what the app answers, and hold repeats to the words said&lt;/li&gt;
+&lt;li&gt;feat(smith): a saved note is changed or forgotten in the conversation&lt;/li&gt;
+&lt;li&gt;feat(smith): run something for a while, and tell asking from wanting, in changes set for later&lt;/li&gt;
+&lt;li&gt;fix(smith): carry out the second thing asked for, whatever kind the first one was&lt;/li&gt;
+&lt;li&gt;fix(smith): say where a restart and Home Assistant&amp;#x27;s own updates are done&lt;/li&gt;
+&lt;li&gt;fix(smith): the server&amp;#x27;s own access token counts as an administrator for Smith&amp;#x27;s tools&lt;/li&gt;
+&lt;li&gt;feat(smith): take &amp;quot;yes, and also …&amp;quot; as the yes, and do the rest after it&lt;/li&gt;
+&lt;li&gt;feat(smith): hand Smith a photo, PDF or file and have it act on what it says&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.5557-202612231833/ForgeCLI-Pro-1.6.0-dev.5557.dmg" length="286712273" type="application/octet-stream" sparkle:edSignature="A1DpmovySO5v8lXO6YmosOTAL/LI2TlThanGvlH0DJpM+uTX7O2507J+mknRTj92M4tuL/tY7RjVpMD7ZJfjAg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.5300</title>
             <pubDate>Tue, 22 Dec 2026 10:22:55 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
