@@ -2,6 +2,33 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.5654</title>
+            <pubDate>Thu, 24 Dec 2026 05:57:24 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612240539</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.5654</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.5654&lt;/h2&gt;
+&lt;p&gt;Build 202612240539 · commit 5449025d6 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a lost reply keeps what was sent into it, so the request is only asked about and never sent again&lt;/li&gt;
+&lt;li&gt;fix(smith): an answer written as plain words is held to the same checks as one given by its tool&lt;/li&gt;
+&lt;li&gt;feat(smith): a question&amp;#x27;s shape opens a small reading of what they want and never settles it&lt;/li&gt;
+&lt;li&gt;fix(smith): a part of a call misspelt or a false written as text is read as meant&lt;/li&gt;
+&lt;li&gt;fix(smith): whether work needs their bills is asked by itself and holds for every call; no bill figure goes into a watch&lt;/li&gt;
+&lt;li&gt;feat(smith): a question they pass over is not put twice; what fits best is taken and said&lt;/li&gt;
+&lt;li&gt;feat: what they asked to have done once it is so is done at their next words, not asked again&lt;/li&gt;
+&lt;li&gt;fix(smith): bills never go into a schedule, a report, an agent&amp;#x27;s task or a thread, and no hour is asked for one&lt;/li&gt;
+&lt;li&gt;fix(smith): a watch is not set up as one look, nor called changed when it stands as it stood, and found work is kept&lt;/li&gt;
+&lt;li&gt;fix(smith): remove plainly and restore from a fixed tool&lt;/li&gt;
+&lt;li&gt;fix(smith): keep restored items eligible and retry definite refusals&lt;/li&gt;
+&lt;li&gt;feat(smith): restore removed items from private device copies&lt;/li&gt;
+&lt;li&gt;feat(smith): offer receipted restoration only from device copies&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.5654-202612240539/ForgeCLI-Pro-1.6.0-dev.5654.dmg" length="285479596" type="application/octet-stream" sparkle:edSignature="EetTelu3QbdlxuR6YHaoV3DwyB/mIUMEVfTrbgsrsXcwqsd0as0oR5UPXF5zMwtIuP3FL1zl4a6hj3Ek4HxZAw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.5557</title>
             <pubDate>Wed, 23 Dec 2026 18:55:58 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
