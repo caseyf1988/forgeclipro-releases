@@ -2,6 +2,49 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.5986</title>
+            <pubDate>Fri, 25 Dec 2026 09:26:46 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612250902</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.5986</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.5986&lt;/h2&gt;
+&lt;p&gt;Build 202612250902 · commit d67bb6873 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;feat(smith): “restart Home Assistant” goes to Smith where its server says Smith restarts it&lt;/li&gt;
+&lt;li&gt;fix(mac): a thread marked with a pointer shows it; the pairing field sits above the route line&lt;/li&gt;
+&lt;li&gt;fix(delivery): open the output file before the runner starts, so a quick runner&amp;#x27;s output is kept&lt;/li&gt;
+&lt;li&gt;fix(mac): archiving several threads asks first, and &amp;quot;Pair Again&amp;quot; lands on a page that can pair&lt;/li&gt;
+&lt;li&gt;fix(promote): nothing promotes without the iPad typing run; the way round is removed&lt;/li&gt;
+&lt;li&gt;fix(connection): a missed pong is shown and asked for once more before the socket is closed (GH #704 1(b), 5)&lt;/li&gt;
+&lt;li&gt;feat(smith): camera questions take half the time, and a failed round is told as failed&lt;/li&gt;
+&lt;li&gt;feat(smith): camera questions go to Smith where its server says Smith answers them&lt;/li&gt;
+&lt;li&gt;feat(smith): the household status says that Smith answers the camera questions itself&lt;/li&gt;
+&lt;li&gt;feat(smith): what Smith just added comes off when asked, without a question&lt;/li&gt;
+&lt;li&gt;feat(smith): a rhythm read from the words alone turns a call back once, and no longer refuses it for good&lt;/li&gt;
+&lt;li&gt;fix(smith): whether a change in the home is wanted now is read from the message, not from a list of words&lt;/li&gt;
+&lt;li&gt;fix(smith): an item the device says it did not add is not there, and one open item no longer holds up another&lt;/li&gt;
+&lt;li&gt;feat(smith): both quicker ways are on in the server&amp;#x27;s own Smith&lt;/li&gt;
+&lt;li&gt;feat(smith): a reply is read before the main round only where it names the step&lt;/li&gt;
+&lt;li&gt;fix(reader): the household reader carries the text helpers and not what changes the house&lt;/li&gt;
+&lt;li&gt;fix(smith): an ordinary word such as &amp;quot;want&amp;quot; no longer opens the door&amp;#x27;s second question&lt;/li&gt;
+&lt;li&gt;fix: the household reader kit lists the imports #808 and this wave added (still not stageable)&lt;/li&gt;
+&lt;li&gt;fix: closed file lists hold again after the child-environment helper; a refused terminal keeps its diagnosis&lt;/li&gt;
+&lt;li&gt;fix(ios): Keybindings can record a shortcut on iPad and iPhone&lt;/li&gt;
+&lt;li&gt;fix(ios): ⌘, opens Settings from an iPad or iPhone keyboard&lt;/li&gt;
+&lt;li&gt;fix(mac): a list swapped in for another keeps its own hover guard (GH #792)&lt;/li&gt;
+&lt;li&gt;fix(composer): refusals in the thread say harness, as the pill does (GH #788 second pass)&lt;/li&gt;
+&lt;li&gt;fix(smith): a new hand-over goes at once where only the device said how the last one ended&lt;/li&gt;
+&lt;li&gt;fix(smith): which waiting thread is meant is known from the exchange, not from how Smith worded it&lt;/li&gt;
+&lt;li&gt;fix(update-driver): the inventory and round trips show the operator what the hand-made driver did&lt;/li&gt;
+&lt;li&gt;feat(smith): what they asked for comes before an idea of its own, and a taken name never changes the job they have (160, 161)&lt;/li&gt;
+&lt;li&gt;feat(updates): one driver works out the model machine&amp;#x27;s update pair and runs the switch chain&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.5986-202612250902/ForgeCLI-Pro-1.6.0-dev.5986.dmg" length="289287666" type="application/octet-stream" sparkle:edSignature="E4DiiquiiSKXgBVlGrysjEd+QxoTJBYWVAfe4ARK7RE23MkBi1tziR+3ZZJHtzDQ1Z5I8hGEsA8cp+R3uU+FDA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.5654</title>
             <pubDate>Thu, 24 Dec 2026 05:57:24 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
