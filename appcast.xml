@@ -2,6 +2,37 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6048</title>
+            <pubDate>Fri, 25 Dec 2026 20:44:26 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612252024</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6048</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6048&lt;/h2&gt;
+&lt;p&gt;Build 202612252024 · commit 73a9a1991 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): Clear says Smith still has the last few requests only where the home doesn&amp;#x27;t empty them&lt;/li&gt;
+&lt;li&gt;feat(smith): the page of kept conversations says that a clear leaves nothing in memory&lt;/li&gt;
+&lt;li&gt;fix(smith): a bill change read from plain words is offered; a briefing drawn beside a read opens&lt;/li&gt;
+&lt;li&gt;feat(smith): both ways of clearing say that nothing is left in memory&lt;/li&gt;
+&lt;li&gt;fix(smith): a house check or briefing asked in any words opens its card and is set up on a yes&lt;/li&gt;
+&lt;li&gt;fix(composer): no effort chosen sends none, and a saved model that was replaced is said&lt;/li&gt;
+&lt;li&gt;fix(smith): clearing a conversation empties what Smith holds of it, kept or not&lt;/li&gt;
+&lt;li&gt;fix(smith): a request for recurring work leaves no note, and a date is the same one however they wrote it&lt;/li&gt;
+&lt;li&gt;fix(smith): a house check with no hour is set up, a named place is looked up first, and the town given when asked is kept&lt;/li&gt;
+&lt;li&gt;feat(smith): the page empties itself when Smith is told to forget a conversation; the stand-in pauses a schedule read in words&lt;/li&gt;
+&lt;li&gt;fix(smith): what was said later of a thing is found with it, and a moved event doesn&amp;#x27;t overlap itself&lt;/li&gt;
+&lt;li&gt;feat(smith): a page is told which exchanges were forgotten, and what was taken out leaves Smith&amp;#x27;s own conversation too&lt;/li&gt;
+&lt;li&gt;feat(smith): the app says what Smith&amp;#x27;s home keeps of earlier conversations, and Clear reaches it&lt;/li&gt;
+&lt;li&gt;feat(smith): what was only supposed isn&amp;#x27;t kept, &amp;quot;only joking&amp;quot; takes a fresh note out, and an agent named loosely is given the work&lt;/li&gt;
+&lt;li&gt;feat(smith): questions about the finance app may go to Smith: exact revision check, smithFinanceV1; decision 198&lt;/li&gt;
+&lt;li&gt;feat(smith): a backup of Home Assistant may be asked for aloud; updates stay typed&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6048-202612252024/ForgeCLI-Pro-1.6.0-dev.6048.dmg" length="273292971" type="application/octet-stream" sparkle:edSignature="F8pj334HCZb4XUQUxj5+OQsUepVmxQzUGyswB9g2tLq2V6RZEqEUhVUvoKuke70z54h9n0vibnzHbekuuMkYBw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.5986</title>
             <pubDate>Fri, 25 Dec 2026 09:26:46 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
