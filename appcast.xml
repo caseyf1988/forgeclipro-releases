@@ -2,6 +2,42 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6201</title>
+            <pubDate>Sat, 26 Dec 2026 10:43:23 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612261023</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6201</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6201&lt;/h2&gt;
+&lt;p&gt;Build 202612261023 · commit 6863dfc71 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix: a frozen call only told of is looked into; Smith never offers to watch the connection; a line that is down comes with what is worth trying&lt;/li&gt;
+&lt;li&gt;fix: what the home-network look timed is the answer; no watch is promised on the connection; a named provider&amp;#x27;s thread there says what it reads&lt;/li&gt;
+&lt;li&gt;fix: the home-network look tries a router only at a home&amp;#x27;s own address, held in the reader and tested&lt;/li&gt;
+&lt;li&gt;fix(smith): an integration that was looked at and gave no address is not counted as never looked at&lt;/li&gt;
+&lt;li&gt;fix(smith): updates asked for by tonight go in now; only a later start waits, and the question knows the hour&lt;/li&gt;
+&lt;li&gt;fix(smith): a yes for updates never rests on invented words or a later hour; a box Forge has no line for is looked up in the house&lt;/li&gt;
+&lt;li&gt;fix(smith): updates found waiting go in on a wish to put the house in order; mail is looked in under a second name; a refused look is told&lt;/li&gt;
+&lt;li&gt;fix(smith): a search of the mail that asks for too much is made again word by word, and what has a name is looked for there before Smith says it is nowhere&lt;/li&gt;
+&lt;li&gt;fix(smith): the reason stands in every house check, their mail is looked in first for what was written to them, and money figures say since when&lt;/li&gt;
+&lt;li&gt;fix(smith): name the mail page as the app shows it (Smith, Manage, Home, Mail, Mail accounts)&lt;/li&gt;
+&lt;li&gt;feat(server): a money answer says it came from the money records, and the reads are offered only where their guard would pass&lt;/li&gt;
+&lt;li&gt;feat(smith): a question about mail with none connected says where it is connected&lt;/li&gt;
+&lt;li&gt;feat(server): refunds can be asked for by themselves in Smith&amp;#x27;s money questions, and pay never reads as refunds&lt;/li&gt;
+&lt;li&gt;fix(smith): no words go to the mail&amp;#x27;s own server once their money is in a turn; soak test holds under load&lt;/li&gt;
+&lt;li&gt;feat(smith): their money questions answered from the finance app&amp;#x27;s own sums; Smith knows it lives in Forge&lt;/li&gt;
+&lt;li&gt;feat(smith): a camera check&amp;#x27;s report is on screen as soon as it is read&lt;/li&gt;
+&lt;li&gt;feat(smith): a business they ask about goes out by its name, and nobody&amp;#x27;s own name does&lt;/li&gt;
+&lt;li&gt;fix(smith): a sentence is answered where Smith&amp;#x27;s own turn doesn&amp;#x27;t take it, though the device says what it could put back&lt;/li&gt;
+&lt;li&gt;fix(package): the restart worker&amp;#x27;s own name in the package recipe, so earlier releases still build as they were&lt;/li&gt;
+&lt;li&gt;feat(smith): Smith restarts Home Assistant through the connection made in the app, once, and says what it saw when it came back&lt;/li&gt;
+&lt;li&gt;fix(kit): the door check names a call that was lost, and the engine&amp;#x27;s fifth load is written down&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6201-202612261023/ForgeCLI-Pro-1.6.0-dev.6201.dmg" length="278450457" type="application/octet-stream" sparkle:edSignature="RO6b/jYGJxNAJ6VCUJfjj5q6r1rm9rx9Cudcplz6g+oj7LNKpU448H234d/vKgbxfAfFXmkAzVlv9yAYE6KdAg==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6048</title>
             <pubDate>Fri, 25 Dec 2026 20:44:26 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
