@@ -2,6 +2,28 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6259</title>
+            <pubDate>Sat, 26 Dec 2026 17:05:04 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612261640</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6259</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6259&lt;/h2&gt;
+&lt;p&gt;Build 202612261640 · commit 6d8980bb7 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): an answer from the server&amp;#x27;s calendar always says it saw only the iCloud one&lt;/li&gt;
+&lt;li&gt;fix(smith): a look at the calendar is set against the last one that read the same calendar&lt;/li&gt;
+&lt;li&gt;feat(smith): purchases tell what they come to without one kind or one name, and their days&lt;/li&gt;
+&lt;li&gt;feat(smith): what a money question asks across the rows is worked out by the read, never picked out by the model&lt;/li&gt;
+&lt;li&gt;feat: a look at their calendar goes on with no device there, where their own server reads it&lt;/li&gt;
+&lt;li&gt;fix: a reminder plainly asked for goes in beside a mail and bills; long money lists are given by size too&lt;/li&gt;
+&lt;li&gt;feat(smith): a name only a bill gave is looked for in their mail on this server, and never sent&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6259-202612261640/ForgeCLI-Pro-1.6.0-dev.6259.dmg" length="288509682" type="application/octet-stream" sparkle:edSignature="Tw3OiXQvzJWVB1rPfG4jbx1+XEO+3tXZiee0aPs4sLSNm9GlSFLGOqo5o5t6OR/Ah0ursbOPSTp1B26jUUFSBA==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6201</title>
             <pubDate>Sat, 26 Dec 2026 10:43:23 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
