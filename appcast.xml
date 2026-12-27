@@ -2,6 +2,29 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6370</title>
+            <pubDate>Sun, 27 Dec 2026 06:58:25 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612270634</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6370</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6370&lt;/h2&gt;
+&lt;p&gt;Build 202612270634 · commit 8ed3f3df2 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): ten days back means ten days to the minute, and &amp;quot;this weekend&amp;quot; names the one just over beside the coming one&lt;/li&gt;
+&lt;li&gt;fix(smith): an app that can put an item back isn&amp;#x27;t asked first when they say to take it off&lt;/li&gt;
+&lt;li&gt;fix(smith): &amp;quot;this weekend&amp;quot; also names the last one, and a look at how the house was isn&amp;#x27;t answered from general knowledge&lt;/li&gt;
+&lt;li&gt;fix(smith): two stretches that share days are not told as one against the other&lt;/li&gt;
+&lt;li&gt;feat(smith): what bills add up to, which kind changed most, and the paydays ahead are worked out by the read&lt;/li&gt;
+&lt;li&gt;fix(release): privacy check reads the end of a Swift conformance record as the offset it is&lt;/li&gt;
+&lt;li&gt;feat(smith): the finance app&amp;#x27;s Ask screen may be answered with its two reads (smith-with-reads)&lt;/li&gt;
+&lt;li&gt;fix(smith): a watch of the connection says that a stop of a minute can slip between two looks&lt;/li&gt;
+&lt;li&gt;fix(smith): a watch of the connection says when it was last seen down, and that what falls between two looks does not show&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6370-202612270634/ForgeCLI-Pro-1.6.0-dev.6370.dmg" length="279950973" type="application/octet-stream" sparkle:edSignature="PdlMhJyR8BbvB2glQleOpscHkP0mcVeKsSSnBX15OFsTFoTFbOmtYewirNOrUHst1Ug0P5L1eNPeYLYCU0IiBw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6259</title>
             <pubDate>Sat, 26 Dec 2026 17:05:04 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
