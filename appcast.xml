@@ -2,6 +2,25 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6454</title>
+            <pubDate>Sun, 27 Dec 2026 15:15:36 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612271451</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6454</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6454&lt;/h2&gt;
+&lt;p&gt;Build 202612271451 · commit 2af9a59ec · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix: a reply that broke off twice keeps its tools, and one without them says nothing was done (246)&lt;/li&gt;
+&lt;li&gt;fix: &amp;quot;at 3 tonight&amp;quot; is three in the night, and &amp;quot;last night&amp;quot; is the night just gone (243)&lt;/li&gt;
+&lt;li&gt;feat(smith): a device can have its first sentence&amp;#x27;s opening read ahead (#543)&lt;/li&gt;
+&lt;li&gt;feat: the steps shown while Smith works are fixed lines and go on over the parts&lt;/li&gt;
+&lt;li&gt;feat: Smith says which list a reminder went into&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6454-202612271451/ForgeCLI-Pro-1.6.0-dev.6454.dmg" length="289906661" type="application/octet-stream" sparkle:edSignature="SOasqodV4NRi5DyeMkPhLlUBAkAzCigmIWbXqKmxI7epdzmqOTc9uJm15i+aovVrTm651wT23f4Efxt2tiObBw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6370</title>
             <pubDate>Sun, 27 Dec 2026 06:58:25 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
