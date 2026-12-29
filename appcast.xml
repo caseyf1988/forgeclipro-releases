@@ -2,6 +2,22 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6746</title>
+            <pubDate>Tue, 29 Dec 2026 17:07:31 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612291639</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6746</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6746&lt;/h2&gt;
+&lt;p&gt;Build 202612291639 · commit 6f1fa76ac · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(bills): a bill announced early that is due inside the list stands in it once&lt;/li&gt;
+&lt;li&gt;feat(smith): the whole list of bills is read whole, and an answer from part of one says so later&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6746-202612291639/ForgeCLI-Pro-1.6.0-dev.6746.dmg" length="287058712" type="application/octet-stream" sparkle:edSignature="qsCO1+BV+GoNRB4kLsmblgt+goCtTOFUQTZR4Fz2Q5YGm3vSObMxTOMrEtaK9fkMBfh/2gsOA7187FZyZLUOAQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6714</title>
             <pubDate>Tue, 29 Dec 2026 13:04:05 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
