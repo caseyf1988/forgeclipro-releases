@@ -2,6 +2,25 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6679</title>
+            <pubDate>Tue, 29 Dec 2026 06:45:38 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612290615</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6679</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6679&lt;/h2&gt;
+&lt;p&gt;Build 202612290615 · commit 285683f1f · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(smith): a money answer kept apart is never said again as its own stand-in line&lt;/li&gt;
+&lt;li&gt;feat(smith): money reads can carry accounts, the cash ahead and the payday plan, and bills say what the bank shows&lt;/li&gt;
+&lt;li&gt;fix(local-platform): the Responses door keeps a model&amp;#x27;s own thought from going back to it (#835)&lt;/li&gt;
+&lt;li&gt;fix(local-platform): a new door may stand behind a running scheduler of an earlier controller (#835)&lt;/li&gt;
+&lt;li&gt;fix(local-platform): the Responses door takes Codex 0.180&amp;#x27;s tool groups and its outputs without a call (#835)&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6679-202612290615/ForgeCLI-Pro-1.6.0-dev.6679.dmg" length="287855210" type="application/octet-stream" sparkle:edSignature="HnSptId9XQRR02JpSC++DINAaWqLY4Z6mBYjqj8goLZgtAqZpctpTGdtLpUOn0qG2wPikevAdfwY6tmVErN7CQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6647</title>
             <pubDate>Tue, 29 Dec 2026 03:52:41 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
