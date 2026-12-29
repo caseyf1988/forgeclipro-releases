@@ -2,6 +2,21 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6647</title>
+            <pubDate>Tue, 29 Dec 2026 03:52:41 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612290324</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6647</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6647&lt;/h2&gt;
+&lt;p&gt;Build 202612290324 · commit 1891d2b1a · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;Maintenance update from the verified build.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6647-202612290324/ForgeCLI-Pro-1.6.0-dev.6647.dmg" length="291129176" type="application/octet-stream" sparkle:edSignature="qley3vg0vjoyPodPMHHawD7k+eitPLYYnl0f03c1PoKQPmc3rUZ4SBHN25zYwgGoo4ji5D55Nu9UVsJ4zRNbAQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6627</title>
             <pubDate>Mon, 28 Dec 2026 22:48:32 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
