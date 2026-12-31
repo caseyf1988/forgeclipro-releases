@@ -2,6 +2,28 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6837</title>
+            <pubDate>Thu, 31 Dec 2026 16:48:06 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612311622</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6837</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6837&lt;/h2&gt;
+&lt;p&gt;Build 202612311622 · commit 28965ba91 · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix: bound Mac selection hits to rendered glyphs and reuse stable sources&lt;/li&gt;
+&lt;li&gt;fix: keep selection projection aligned with rendered modes and runs&lt;/li&gt;
+&lt;li&gt;fix: reject stale document selection receipts after layout changes&lt;/li&gt;
+&lt;li&gt;feat: derive Mac selection snapshots from laid-out rows&lt;/li&gt;
+&lt;li&gt;fix: identify Smith waiting and sent messages by ID&lt;/li&gt;
+&lt;li&gt;fix: settle relayed Smith questions from journal facts&lt;/li&gt;
+&lt;li&gt;fix: keep uncertain bill payments uncertain in Smith&amp;#x27;s figure sheet&lt;/li&gt;
+&lt;li&gt;fix: mark answered Smith question cards as recorded&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6837-202612311622/ForgeCLI-Pro-1.6.0-dev.6837.dmg" length="293137131" type="application/octet-stream" sparkle:edSignature="BLz7yhZidfnzUm6df15H+xPyna+1RDGxY9GCPwjxriNobx3nPC77UJCmrcqeLv5zdT531HmY3hw2Xe+vHdbnCQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6786</title>
             <pubDate>Wed, 30 Dec 2026 15:09:04 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
