@@ -2,6 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.6875</title>
+            <pubDate>Thu, 31 Dec 2026 20:48:57 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202612312015</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.6875</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.6875&lt;/h2&gt;
+&lt;p&gt;Build 202612312015 · commit b3af9da9a · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix(self-update): report closed and unsaved choices truthfully&lt;/li&gt;
+&lt;li&gt;feat(smith): a server&amp;#x27;s name is known as a server&amp;#x27;s&lt;/li&gt;
+&lt;li&gt;fix(smith): a payment that looks like a bill&amp;#x27;s keeps its doubt in the kept figures&lt;/li&gt;
+&lt;li&gt;fix(self-update): a step that was not written down was not taken; a request ends when its proof no longer fits&lt;/li&gt;
+&lt;li&gt;fix(self-update): a switch that was not written down is said and never opens; a way back being made ends with its request&lt;/li&gt;
+&lt;li&gt;fix: keep unavailable idle switch correction silent&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.6875-202612312015/ForgeCLI-Pro-1.6.0-dev.6875.dmg" length="286886667" type="application/octet-stream" sparkle:edSignature="/O9GxdYPV5gLhr5OP5FnAikRwCzXpsa3qUszx9R1i5hw4JU9mscoOpLaTDkfbT7uZx/VZoUoLXqcG1BO8GvlCQ==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6837</title>
             <pubDate>Thu, 31 Dec 2026 16:48:06 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
