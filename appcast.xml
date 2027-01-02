@@ -2,6 +2,35 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.6.0-dev.7029</title>
+            <pubDate>Sat, 02 Jan 2027 12:42:49 -0500</pubDate>
+            <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>202701021222</sparkle:version>
+            <sparkle:shortVersionString>1.6.0-dev.7029</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description>&lt;h2&gt;Forge Pro 1.6.0-dev.7029&lt;/h2&gt;
+&lt;p&gt;Build 202701021222 · commit 938377e1a · beta channel&lt;/p&gt;&lt;ul&gt;
+&lt;li&gt;fix: the numbers asked for in a hand-over are never a thread&amp;#x27;s work&lt;/li&gt;
+&lt;li&gt;fix(smith): more for a running thread starts no second thread after its answer&lt;/li&gt;
+&lt;li&gt;fix(smith): &amp;quot;have Claude find out…&amp;quot; in a money talk goes the way that is open&lt;/li&gt;
+&lt;li&gt;fix(smith): what they type after &amp;quot;what do you mean by those?&amp;quot; goes at once&lt;/li&gt;
+&lt;li&gt;fix(smith): only words known to be typed go along, and a yes counts once&lt;/li&gt;
+&lt;li&gt;fix(smith): a purchase that pays another bill is said, never &amp;quot;no purchase under its name&amp;quot;&lt;/li&gt;
+&lt;li&gt;fix(smith): nothing the model wrote goes out with work handed over from a money talk&lt;/li&gt;
+&lt;li&gt;fix(smith): mark an unrecorded time before it starts, write every line whole, let go of ends that never came&lt;/li&gt;
+&lt;li&gt;fix(smith): a charge the app has for another bill is told, and never that there is none&lt;/li&gt;
+&lt;li&gt;fix(smith): a hand-over out of a money talk asks less and says what is true of it&lt;/li&gt;
+&lt;li&gt;fix(smith): a look for a charge that fails takes nothing of the bank&amp;#x27;s evidence away&lt;/li&gt;
+&lt;li&gt;fix(server): two answers given too early on a busy machine&lt;/li&gt;
+&lt;li&gt;fix(move): git and the open-file check are each asked once for all files&lt;/li&gt;
+&lt;li&gt;perf(smith): the question whether they tell of something answers with its call alone&lt;/li&gt;
+&lt;li&gt;Additional fixes and improvements.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+            <enclosure url="https://github.com/caseyf1988/forgeclipro-releases/releases/download/macos-v1.6.0-dev.7029-202701021222/ForgeCLI-Pro-1.6.0-dev.7029.dmg" length="290487855" type="application/octet-stream" sparkle:edSignature="UT5U+3TALP+pnE39sDxKUnUs+7MZ4/m/0Jbncuuc6W8QDLiKhyAKfGoXffzmjgPLTgYbxyMLpb0y39fqdGEoAw==" />
+        </item>
+    <item>
             <title>1.6.0-dev.6935</title>
             <pubDate>Fri, 01 Jan 2027 05:51:16 -0500</pubDate>
             <link>https://github.com/caseyf1988/forgeclipro-releases/releases</link>
